@@ -1,0 +1,6 @@
+analysis/
+docs/
+.env*
+*.sav
+*.SAV
+.venv/

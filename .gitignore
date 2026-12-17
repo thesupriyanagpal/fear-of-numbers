@@ -1,0 +1,14 @@
+.vercel/
+.env*
+*.sav
+*.SAV
+*.zip
+*.tar.gz
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
